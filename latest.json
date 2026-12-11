@@ -1,1 +1,6 @@
-{}
+{
+  "version": "1.1.0",
+  "url": "https://github.com/yukang21/clipcap-releases/releases/download/v1.1.0/ClipCap.exe",
+  "sha256": "aaa097cb345aef1caad671b12104943a227d6b3c31b2cf79afc729221cc98dbb",
+  "notes": "자동 업데이트 추가 (켜고 1분 뒤·6시간마다 확인, 트레이에서 지금 확인 가능)"
+}

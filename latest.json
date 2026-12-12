@@ -1,6 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/yukang21/clipcap-releases/releases/download/v1.1.0/ClipCap.exe",
-  "sha256": "aaa097cb345aef1caad671b12104943a227d6b3c31b2cf79afc729221cc98dbb",
-  "notes": "자동 업데이트 추가 (켜고 1분 뒤·6시간마다 확인, 트레이에서 지금 확인 가능)"
+  "version": "1.2.0",
+  "url": "https://github.com/yukang21/clipcap-releases/releases/download/v1.2.0/ClipCap.exe",
+  "sha256": "0d45a0ca4dcab6cefe4d2934c3bb5050fd5fba5cfd4e928d62de6d03ca38eb32",
+  "notes": "단축키를 Alt+Shift+1/2/3 으로 바꿈(엑셀과 겹쳐서), 업데이트 서명 확인, 자동 설치·제거 추가",
+  "sig": "0ae5e212b69b1ca203217a88d9271c1ec425fea1d4f99771f6f45ccaa275f9d6dc7cd82d000765587a626c0ffaaae7439fcd25f560ec4d782860db3cf16be8861e6db33c160d8f7ca105efc89723277b42b763c959465600ebda465e420f16a044596e978fccc4cde9f013bdf03fc13d6e7bb16a6f441e0e6e4bd47d0fb30462a826e83ff46b93de84b8c93d90f3593d7d36eb05e68ec14f47b43c1aee77129d792c9c9f71f562d23a87bb3f8a4296c60d39fe2826a57b1301ef49679952f391ebe7719a6d8519c94b5de9160b59ea2e7d89e792b99e7518e51032975a91dbbd004aecd4cf024d1874d1b35c100a3dbe2fc9dee9b66d97f3c84446677d8c784da7cdf8658e5bb94819f125984a7d405a75809500014f527da9dc72ba1dec39c90815f43e526f5c88c54c51e4d5aae58ca0b9c53085d7dbc2af216381bc2c6c9101ed2d851e3622bea00280643f0f65bab3b3bd8ab8e7aa45eb8d392b7e0a477e0bd31a4f24db5ba64ca31ccc55e1978254c9972e0ba62ef0bdb2755aa6e0d739"
 }
